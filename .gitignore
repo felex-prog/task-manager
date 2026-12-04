@@ -122,3 +122,26 @@ dmypy.json
 
 # Pyre type checker
 .pyre/
+
+*.lib
+*.dll
+*.so
+*.dylib
+*.pyd
+
+# Database
+*.db
+*.sqlite
+*.sqlite3
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Local files
+.env
+
